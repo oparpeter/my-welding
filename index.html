@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="icon" type="image/webp" href="tools.webp">
+        <meta name="auther" content="mr Peter">
+        <title>mathews metal workshop</title>
+        <style>
+            body{
+                background-color: darkgray;
+                margin: 0;
+                font-family: Arial, sans-serif;
+
+            }
+            header{
+                background-color: dimgray;
+                padding: 20px;
+                text-align: center;
+            }
+            .container{
+                display: flex;
+                gap: 20px;
+                flex-wrap: wrap;
+            }
+            .column{
+                position: relative;
+                flex: 1;
+                min-width: 300px;
+                border-radius: 8px;
+                overflow: hidden;
+                box-sizing: border-box;
+            }
+            .text-overlay{
+                position: absolute;
+                bottom: 15px;
+                left: 15px;
+                color:whitesmoke;
+                padding: 10px 15px;
+                border-radius: 5px;
+                max-width: 90%;
+            }
+             .container img{
+                width: 75%;
+                height: 250px;
+                object-fit: cover;
+                display: block;
+                border-radius: 8px;
+             }
+             footer{
+                background-color: dimgray;
+                color: whitesmoke;
+                padding: 20px;
+                text-align: center;
+                margin-top: 20px;
+             }
+             nav{
+                text-decoration: none;
+                color:whitesmoke;
+                font-weight: bold;
+                margin: 0 10px;
+             }
+             header:hover{
+             background-color: bisque;
+             color: black;
+             }
+             
+            </style>
+    </head>
+    <body>
+        <header>
+            <h1>mathews metal workshop</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About us</a>
+                <a href="product.html">our product</a>
+                <a href="contact.html">contact us</a>
+                <a href="location.html">Our Location</a>
+            </nav>
+        </header>
+        <div class="container">
+            <div class="column">
+                <img src="welding.webp" alt="a man welding">
+                <div class="text-overlay">we have serviced more than ten communities in the last twenty years</div>
+            </div>
+            <div class="column">
+                <img src="OIP (2).webp" alt="welding">
+                <div class="text-overlay">we do welding</div>
+            </div>
+        </div>
+    <footer>02025.All Right Reserved</footer>
+    </body>
+    
